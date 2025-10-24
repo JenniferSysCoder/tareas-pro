@@ -1,0 +1,17 @@
+body { font-family: Arial, sans-serif; background: #f4f7fc; margin: 0; }
+.container { max-width: 700px; margin: 40px auto; padding: 24px; background: #fff; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,.1); }
+h1 { margin-bottom: 20px; }
+.nueva { display: flex; gap: 8px; margin-bottom: 16px; }
+.nueva input { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 10px; }
+.nueva button { padding: 10px 16px; background: #2563eb; color: white; border: none; border-radius: 10px; cursor: pointer; }
+.nueva button:hover { background: #1e40af; }
+#lista { list-style: none; padding: 0; }
+.item { display: flex; justify-content: space-between; align-items: center; background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 10px; margin-bottom: 8px; padding: 10px; }
+.item.completada .titulo { text-decoration: line-through; color: #94a3b8; }
+.btns button { border: none; padding: 8px 12px; border-radius: 8px; cursor: pointer; color: #fff; }
+.btns .toggle { background: #16a34a; }
+.btns .delete { background: #dc2626; }
+
+/* Botón Editar */
+.btns .edit { background: #0ea5e9; color: #fff; }
+.btns .edit:hover { filter: brightness(0.95); }
